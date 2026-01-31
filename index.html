@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vitta Store Brasil - Ofertas Imperdíveis da Shopee!</title>
+  <meta name="description" content="As melhores ofertas da Shopee direto no seu celular! Cupons, promoções e produtos incríveis. Compre pela @vittastorebrasil"/>
+  
+  <!-- Open Graph / Instagram / WhatsApp -->
+  <meta property="og:title" content="Vitta Store Brasil - Achados da Shopee"/>
+  <meta property="og:description" content="Promoções imperdíveis! Clique e confira os produtos mais vendidos."/>
+  <meta property="og:image" content="URL_DA_SUA_LOGO_AQUI.png"/> <!-- Troque pela URL da sua logo hospedada -->
+  <meta property="og:url" content="URL_DA_SUA_LANDING_AQUI"/>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: #f8f8f8;
+      color: #333;
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    
+    /* Header / Hero */
+    header {
+      background: linear-gradient(135deg, #FF6633 0%, #EE4D2D 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 20px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .logo {
+      max-width: 220px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+    .subtitle {
+      font-size: 1.3rem;
+      opacity: 0.95;
+      margin-bottom: 30px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: white;
+      color: #EE4D2D;
+      font-weight: bold;
+      padding: 16px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.25rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      transition: all 0.3s;
+      margin: 10px;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+    
+    /* Section */
+    section {
+      padding: 50px 0;
+    }
+    h2 {
+      color: #EE4D2D;
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+    }
+    
+    /* Produtos em grid */
+  .products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 320px));  /* ← ajuste aqui */
+  gap: 20px;
+  justify-content: center;          /* centraliza os cards se sobrar espaço */
+  max-width: 1080px;                /* opcional: limita a largura total da grade */
+  margin: 0 auto;                   /* centraliza a seção inteira */
+}
+
+.product-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.25s;
+  width: 100%;
+  max-width: 320px;                 /* ← LIMITE MÁXIMO do card (ajuste se quiser) */
+  margin: 0 auto;                   /* centraliza dentro da célula da grid */
+}
+    .product-card:hover {
+      transform: translateY(-8px);
+    }
+    .product-img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      background: #f8f8f8;
+      padding: 15px;
+    }
+    .product-info {
+      padding: 15px;
+    }
+    .product-title {
+      font-size: 1.1rem;
+      min-height: 44px;
+      margin-bottom: 10px;
+    }
+    .price {
+      color: #EE4D2D;
+      font-size: 1.6rem;
+      font-weight: bold;
+      margin: 8px 0;
+    }
+    .old-price {
+      color: #999;
+      text-decoration: line-through;
+      font-size: 1rem;
+    }
+    .frete {
+      color: #26AA99;
+      font-weight: bold;
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+    
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.95rem;
+    }
+    .insta {
+      color: #EE4D2D;
+      font-weight: bold;
+    }
+    
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+      .subtitle { font-size: 1.1rem; }
+      .btn { padding: 14px 30px; font-size: 1.1rem; }
+    }
+    /* Slider dentro do card */
+    /* Botão COMPRAR - estilo Shopee moderno */
+.btn-comprar {
+  display: block;
+  width: 100%;
+  background: linear-gradient(135deg, #ff6b35 0%, #ee4d2d 100%);
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-align: center;
+  padding: 14px 0;
+  margin-top: 16px;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(238, 77, 45, 0.35); /* sombra laranja suave */
+  transition: all 0.25s ease;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efeito de elevação + sombra maior no hover */
+.btn-comprar:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(238, 77, 45, 0.5);
+  background: linear-gradient(135deg, #ff7e4a 0%, #f55e3e 100%);
+}
+
+/* Efeito de "brilho" interno no clique (opcional, mas legal) */
+.btn-comprar:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(238, 77, 45, 0.4);
+}
+
+/* Ripple effect simples (onda ao clicar) */
+.btn-comprar::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease, height 0.6s ease;
+  pointer-events: none;
+}
+
+.btn-comprar:active::before {
+  width: 300px;
+  height: 300px;
+  opacity: 0;
+}
+
+/* Mobile: botão maior e mais chamativo */
+@media (max-width: 600px) {
+  .btn-comprar {
+    font-size: 1.15rem;
+    padding: 16px 0;
+    margin-top: 20px;
+  }
+}
+.slider {
+  position: relative;
+  width: 100%;
+  height: 220px;          /* altura fixa importante */
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.slides {
+  position: relative;     /* importante para stacking */
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;     /* todas as imagens ocupam o mesmo espaço */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;   /* evita cliques em imagens escondidas */
+}
+
+.slide.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Setas (mantém igual) */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 8px 12px;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.3s;
+  border-radius: 50%;
+}
+
+.slider:hover .prev,
+.slider:hover .next {
+  opacity: 0.8;
+}
+
+.prev { left: 8px; }
+.next { right: 8px; }
+
+.prev:hover, .next:hover {
+  opacity: 1;
+  background: rgba(238,77,45,0.8);
+}
+
+@media (max-width: 600px) {
+  .prev, .next { opacity: 0.7; font-size: 1.6rem; padding: 6px 10px; }
+}
+
+/* Setas */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 8px 12px;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.3s;
+  border-radius: 50%;
+}
+
+.slider:hover .prev,
+.slider:hover .next {
+  opacity: 0.8;
+}
+
+.prev { left: 8px; }
+.next { right: 8px; }
+
+.prev:hover, .next:hover {
+  opacity: 1;
+  background: rgba(238,77,45,0.8); /* laranja Shopee */
+}
+
+/* Mobile: setas sempre visíveis se precisar */
+@media (max-width: 600px) {
+  .prev, .next { opacity: 0.7; }
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <!-- Coloque o link da sua logo hospedada (Imgur, Google Drive, Postimages, etc) -->
+      <img src="LogoVittaStoreBrasil.jpg" alt="Vitta Store Brasil Logo" class="logo">
+      
+      <h1>As Melhores Ofertas da Shopee!</h1>
+      <p class="subtitle">Achados incríveis com preços imbatíveis → direto no app da Shopee</p>
+      
+      <a href="https://collshp.com/vittastorebrasil?view=storefront" target="_blank" class="btn">Ir para a Shopee Agora</a>
+      <a href="https://instagram.com/vittastorebrasil" target="_blank" class="btn btn-outline">Ver no Instagram → @vittastorebrasil</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>Produtos em Destaque</h2>
+      
+      <div class="products">
+  <!-- Produto 1 - exemplo com 4 imagens (pode ter até 5) -->
+    <div class="product-card">
+    <div class="slider">
+    <button class="prev">&lt;</button>
+    <div class="slides">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-ls1l1bbim2h9ec.webp" alt="Produto 1 - Vista 1" class="slide active">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-ls1l1bbiknwt4a.webp" alt="Produto 1 - Vista 2" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/sg-11134201-7qvfa-lex6yg4sbpdb62.webp" alt="Produto 1 - Vista 3" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/sg-11134201-7qvev-lex6y3oojgj759.webp" alt="Produto 1 - Vista 4" class="slide">
+        <!-- Adicione até 5 no total -->
+      </div>
+      <button class="next">&gt;</button>
+    </div>
+    <!-- Aqui entra o link de afiliado – só clica nessa área -->
+    <a href="https://s.shopee.com.br/3LKyKmvQox" target="_blank" class="product-link">
+      <div class="product-title">Mini Ventilador Portátil Usb Recarregável 3 Velocidades - Ideal para Viagens e Escritório</div>
+      <div class="old-price">R$ 23,99</div>
+      <div class="price">R$ 19,99</div>
+      <div class="frete">Frete grátis com cupom</div>
+    </a>
+    <!-- Novo botão COMPRAR -->
+  <a href="https://s.shopee.com.br/3LKyKmvQox" target="_blank" class="btn-comprar">
+    COMPRAR
+  </a>
+    </div>
+</div>
+
+  <!-- Produto 2 - exemplo com 3 imagens -->
+     <div class="product-card">
+    <div class="slider">
+    <button class="prev">&lt;</button>
+    <div class="slides">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfmnz57sjguda6.webp" alt="Produto 1 - Vista 1" class="slide active">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81z1k-me5wxzf53ytc2f.webp" alt="Produto 1 - Vista 2" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81z1k-me5wxzf59l34eb.webp" alt="Produto 1 - Vista 3" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81z1k-me5wxzf5ce8051.webp" alt="Produto 1 - Vista 4" class="slide">
+        <!-- Adicione até 5 no total -->
+      </div>
+      <button class="next">&gt;</button>
+    </div>
+    <!-- Aqui entra o link de afiliado – só clica nessa área -->
+    <a href="https://s.shopee.com.br/9fF1rzVAKA" target="_blank" class="product-link">
+      <div class="product-title">Conjunto Academia Top Fitness e Legging Cintura Alta Zero Transparência Suplex Strep Original</div>
+      <!-- <div class="old-price">R$ 23,99</div> -->
+      <div class="price">R$ R$59,90</div>
+      <div class="frete">Consulte o Frete</div>
+    </a>
+    <!-- Novo botão COMPRAR -->
+  <a href="https://s.shopee.com.br/9fF1rzVAKA" target="_blank" class="btn-comprar">
+    COMPRAR
+  </a>
+    </div>
+</div>
+
+  <!-- Produto 3 - exemplo com 3 imagens -->
+    <div class="product-card">
+    <div class="slider">
+    <button class="prev">&lt;</button>
+    <div class="slides">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj8r67pdw5c2c2.webp" alt="Produto 1 - Vista 1" class="slide active">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj8r67o61b0j5e.webp" alt="Produto 1 - Vista 2" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj8r67pa3w8zb9.webp" alt="Produto 1 - Vista 3" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj8r67pa3w8zb9.webp" alt="Produto 1 - Vista 4" class="slide">
+        <!-- Adicione até 5 no total -->
+      </div>
+      <button class="next">&gt;</button>
+    </div>
+    <!-- Aqui entra o link de afiliado – só clica nessa área -->
+    <a href="https://s.shopee.com.br/8pfut0Ow0v" target="_blank" class="product-link">
+      <div class="product-title">Material Escolar Completo Com Sem Estojo Escolar Feminino Mochila Escolar Feminina Volta As aulas</div>
+      <div class="old-price">R$ 239,90</div>
+      <div class="price">R$ 86,93</div>
+      <div class="frete">Consulte o Frete</div>
+    </a>
+    <!-- Novo botão COMPRAR -->
+  <a href="https://s.shopee.com.br/8pfut0Ow0v" target="_blank" class="btn-comprar">
+    COMPRAR
+  </a>
+    </div>
+</div>
+  <!-- Produto 4 - exemplo com 3 imagens -->
+     <div class="product-card">
+    <div class="slider">
+    <button class="prev">&lt;</button>
+    <div class="slides">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8djuqjp5mup26.webp" alt="Produto 1 - Vista 1" class="slide active">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8djuqjp71f5d6.webp" alt="Produto 1 - Vista 2" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8djuqjp8fzla5.webp" alt="Produto 1 - Vista 3" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8djuqjpb94h31.webp" alt="Produto 1 - Vista 4" class="slide">
+        <!-- Adicione até 5 no total -->
+      </div>
+      <button class="next">&gt;</button>
+    </div>
+    <!-- Aqui entra o link de afiliado – só clica nessa área -->
+    <a href="https://s.shopee.com.br/2qOhk9q8Gi" target="_blank" class="product-link">
+      <div class="product-title">Carregador Bateria 12v Até 300 Amperes Carro Moto Caminhão Range Plane carregador bicicleta elétrica</div>
+      <div class="old-price">R$ 210,00</div>
+      <div class="price">R$ 62,00</div>
+      <div class="frete">Consulte o Frete</div>
+    </a>
+    <!-- Novo botão COMPRAR -->
+  <a href="https://s.shopee.com.br/2qOhk9q8Gi" target="_blank" class="btn-comprar">
+    COMPRAR
+  </a>
+    </div>
+</div>
+  <!-- Produto 5 - exemplo com 3 imagens -->
+    <div class="product-card">
+    <div class="slider">
+    <button class="prev">&lt;</button>
+    <div class="slides">
+        <img src="https://down-br.img.susercontent.com/file/br-11134211-7r98o-m9m10o2zbk02b4.webp" alt="Produto 1 - Vista 1" class="slide active">
+        <img src="https://down-br.img.susercontent.com/file/br-11134211-7r98o-m9m10o2zh6pl46.webp" alt="Produto 1 - Vista 2" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134211-7r98o-m9m10o31ff3t0c.webp" alt="Produto 1 - Vista 3" class="slide">
+        <img src="https://down-br.img.susercontent.com/file/br-11134211-7r98o-m9m10o2zcykiee.webp" alt="Produto 1 - Vista 4" class="slide">
+        <!-- Adicione até 5 no total -->
+      </div>
+      <button class="next">&gt;</button>
+    </div>
+    <!-- Aqui entra o link de afiliado – só clica nessa área -->
+    <a href="https://s.shopee.com.br/1gCkRQdZSc" target="_blank" class="product-link">
+      <div class="product-title">Kit 2x Creatina Hardcore 300g Integralmedica - Melhor Resistência no treino</div>
+      <div class="old-price">R$ 315,99</div>
+      <div class="price">R$ 113,99</div>
+      <div class="frete">Consulte o Frete</div>
+    </a>
+    <!-- Novo botão COMPRAR -->
+  <a href="https://s.shopee.com.br/1gCkRQdZSc" target="_blank" class="btn-comprar">
+    COMPRAR
+  </a>
+    </div>
+</div>
+  <!-- Produto 3 - copie e cole o mesmo padrão, troque imagens e link -->
+  <!-- ... adicione mais produtos ... -->
+</div>
+  </section>
+
+  <section style="background:#fff; text-align:center; padding:60px 20px;">
+    <div class="container">
+      <h2 style="color:#222;">Mais Ofertas no Nosso Instagram!</h2>
+      <p style="font-size:1.3rem; margin:20px 0;">Diariamente postamos os <strong>melhores achados</strong> com cupons exclusivos</p>
+      <a href="https://instagram.com/vittastorebrasil" target="_blank" class="btn" style="background:#EE4D2D; color:white;">
+        Seguir @vittastorebrasil
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Vitta Store Brasil © 2026 • Afiliado Shopee • Compre com segurança na Shopee</p>
+    <p>Entre em contato pelo Instagram: <span class="insta">@vittastorebrasil</span></p>
+  </footer>
+<script>
+  document.querySelectorAll('.product-card').forEach(card => {
+    const slidesContainer = card.querySelector('.slides');
+    const slides = card.querySelectorAll('.slide');
+    const prevBtn = card.querySelector('.prev');
+    const nextBtn = card.querySelector('.next');
+    
+    if (slides.length <= 1) return; // sem slider se só 1 imagem
+
+    let currentIndex = 0;
+    let interval;
+
+    function showSlide(index) {
+      slides.forEach((s, i) => {
+        s.classList.toggle('active', i === index);
+      });
+      // Se quiser slide horizontal em vez de fade, descomente abaixo e comente o opacity:
+      // slidesContainer.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    function nextSlide() {
+      currentIndex = (currentIndex + 1) % slides.length;
+      showSlide(currentIndex);
+    }
+
+    function prevSlide() {
+      currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+      showSlide(currentIndex);
+    }
+
+    // Auto-avançar a cada 3 segundos
+    function startAuto() {
+      interval = setInterval(nextSlide, 3000);
+    }
+
+    function stopAuto() {
+      clearInterval(interval);
+    }
+
+    // Eventos
+    prevBtn.addEventListener('click', () => {
+      prevSlide();
+      stopAuto(); startAuto(); // reinicia timer
+    });
+
+    nextBtn.addEventListener('click', () => {
+      nextSlide();
+      stopAuto(); startAuto();
+    });
+
+    // Pausa no hover (opcional - descomente se quiser)
+    // card.addEventListener('mouseenter', stopAuto);
+    // card.addEventListener('mouseleave', startAuto);
+
+    // Inicia
+    showSlide(0);
+    startAuto();
+  });
+</script>
+</body>
+</html>
